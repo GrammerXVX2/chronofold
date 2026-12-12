@@ -1,0 +1,15 @@
+# --- Version control & CI ---
+.git
+.gitignore
+.github
+
+# --- Local state that must never leak into the image ---
+node_modules
+data
+
+# --- Docs & Docker meta (not needed inside the build context) ---
+*.md
+.dockerignore
+
+# --- Deployment helpers (future nginx split; not part of the image) ---
+deploy

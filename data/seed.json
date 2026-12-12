@@ -1,0 +1,98 @@
+[
+  {
+    "id": "seed-01",
+    "date": "2023-03-14",
+    "title": "Moved across the country",
+    "text": "Three suitcases, one train ticket and a rented room with a radiator that sang at night. Everything I own fit in a corner, and it felt like freedom.",
+    "mood": "milestone",
+    "tags": ["moving", "fresh-start"]
+  },
+  {
+    "id": "seed-02",
+    "date": "2023-06-02",
+    "title": "First open-source release",
+    "text": "Tagged v0.1.0 at 1am, refreshed the npm page every five minutes. Somebody I have never met downloaded it the next morning.",
+    "mood": "joy",
+    "tags": ["code", "open-source"]
+  },
+  {
+    "id": "seed-03",
+    "date": "2023-09-18",
+    "title": "The guitar gathered dust",
+    "text": "Stopped playing for almost a year. Sold the amp, kept the guitar under the bed. Some losses are quiet and take a while to explain.",
+    "mood": "loss",
+    "tags": ["music"]
+  },
+  {
+    "id": "seed-04",
+    "date": "2023-11-05",
+    "title": "Miso came home",
+    "text": "A rescue cat with one crooked ear and an unshakeable opinion about doorways. She inspected the apartment and approved of the windowsill.",
+    "mood": "joy",
+    "tags": ["pets", "family"]
+  },
+  {
+    "id": "seed-05",
+    "date": "2024-02-11",
+    "title": "Quiet launch, loud lesson",
+    "text": "Shipped the side project to zero users. The postmortem I wrote myself was the most useful document of the quarter.",
+    "mood": "note",
+    "tags": ["code", "lessons"]
+  },
+  {
+    "id": "seed-06",
+    "date": "2024-05-19",
+    "title": "The book that bent the road",
+    "text": "Picked it up for the cover and put it down three days later with a completely different idea of what I wanted to be doing in five years.",
+    "mood": "idea",
+    "tags": ["books", "direction"]
+  },
+  {
+    "id": "seed-07",
+    "date": "2024-08-24",
+    "title": "First harvest from the balcony",
+    "text": "Nine cherry tomatoes, two cucumbers and a basil plant that survived my neglect. The salad was small and absolutely ridiculous with pride.",
+    "mood": "joy",
+    "tags": ["garden", "home"]
+  },
+  {
+    "id": "seed-08",
+    "date": "2024-12-08",
+    "title": "Old friend, long call",
+    "text": "Four hours on the phone with the friend I let drift for two years. We picked up mid-sentence, as if the silence had been a comma.",
+    "mood": "milestone",
+    "tags": ["friends", "connection"]
+  },
+  {
+    "id": "seed-09",
+    "date": "2025-04-13",
+    "title": "Night photography clicked",
+    "text": "Long exposures of the bridge, head on the tripod, breath held. The city at 2am is a different creature and my camera finally agreed.",
+    "mood": "idea",
+    "tags": ["photography", "nights"]
+  },
+  {
+    "id": "seed-10",
+    "date": "2025-06-21",
+    "title": "Morning pages, day one hundred",
+    "text": "Three handwritten pages before coffee, every day since March. The ritual survived travel, illness and one very stubborn cat.",
+    "mood": "note",
+    "tags": ["ritual", "writing"]
+  },
+  {
+    "id": "seed-11",
+    "date": "2025-10-12",
+    "title": "First marathon finish",
+    "text": "Four hours and twelve minutes. Legs like lead, heart like thunder, tears at the line. The medal hangs where I can see it.",
+    "mood": "milestone",
+    "tags": ["running", "health"]
+  },
+  {
+    "id": "seed-12",
+    "date": "2026-02-07",
+    "title": "My first conference talk",
+    "text": "Twenty minutes on stage about the failure nobody publishes. Hands shook until slide three, then the story carried itself.",
+    "mood": "milestone",
+    "tags": ["speaking", "career"]
+  }
+]

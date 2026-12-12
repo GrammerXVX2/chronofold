@@ -1,0 +1,29 @@
+# -----------------------------------------------------------------------------
+# Chronofold — Docker Compose deployment
+#
+# Deploy locally in WSL:
+#     docker compose up -d --build
+# The site (API + static frontend, both served by the Node API) is then at:
+#     http://localhost:8090        health: http://localhost:8090/api/healthz
+#
+# Both `image` and `build` are set: Compose builds the image locally when it
+# does not exist yet; pull_policy: missing means the published
+# ghcr.io/grammerxvx2/chronofold:latest is only pulled if there is no local
+# image/build available. The healthcheck is inherited from the Dockerfile.
+# -----------------------------------------------------------------------------
+
+services:
+  chronofold:
+    image: ghcr.io/grammerxvx2/chronofold:latest
+    build:
+      context: .
+    pull_policy: missing
+    container_name: chronofold
+    ports:
+      - "8090:8080"
+    volumes:
+      - chronofold-data:/data
+    restart: unless-stopped
+
+volumes:
+  chronofold-data:

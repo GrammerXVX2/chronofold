@@ -146,3 +146,39 @@ body {
   .event-card { margin-left: 40px; }
   .event-card::before { left: -32px; }
 }
+
+/* ---------- reviewer patches (mobile-review + a11y-review) ---------- */
+
+/* Mobile: card actions always visible on touch; 16px inputs stop iOS zoom-on-focus. */
+@media (max-width: 560px) {
+  .event-actions { opacity: 1; }
+  .event-head { padding-right: 64px; }
+  .search,
+  .dialog input,
+  .dialog textarea,
+  .dialog select { font-size: 16px; }
+  .footer { flex-wrap: wrap; gap: 6px; }
+  .icon-btn { width: 36px; height: 36px; font-size: 16px; }
+  .tag-chip { padding: 8px 16px; }
+}
+
+/* Screen-reader-only live region */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%);
+  white-space: nowrap; border: 0;
+}
+
+/* Keyboard focus visibility */
+.event-card:focus-within .event-actions { opacity: 1; }
+.dialog select:focus { border-color: var(--accent); }
+.btn:focus-visible, .icon-btn:focus-visible, .tag-chip:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+
+/* Motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .event-card { opacity: 1; transform: none; transition: none; }
+  .btn, .event-actions, .icon-btn { transition: none; }
+  .btn:hover { transform: none; }
+}

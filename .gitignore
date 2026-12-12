@@ -1,3 +1,10 @@
 .DS_Store
 Thumbs.db
 *.log
+data/.chaos-test.json
+data/.conc-test.json
+data/.contract-test.json
+data/.selftest-events.json
+data/.selftest-events.json.tmp
+data/events.json
+data/events.json.tmp

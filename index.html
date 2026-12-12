@@ -21,7 +21,7 @@
 </header>
 
 <section class="filters" id="filters" aria-label="Timeline filters">
-  <input id="search" class="search" type="search" placeholder="Search moments…">
+  <input id="search" class="search" type="search" placeholder="Search moments…" aria-label="Search moments">
   <div class="tag-row" id="tag-row"></div>
 </section>
 
@@ -29,12 +29,12 @@
   <div class="spine" aria-hidden="true"></div>
   <ol class="timeline" id="timeline"></ol>
   <div class="empty" id="empty-state" hidden>
-    <div class="empty-glyph">✦</div>
+    <div class="empty-glyph" aria-hidden="true">✦</div>
     <p>The fold is empty. Capture your first moment.</p>
   </div>
 </main>
 
-<dialog id="event-dialog" class="dialog">
+<dialog id="event-dialog" class="dialog" aria-labelledby="dialog-title">
   <form id="event-form" method="dialog">
     <h2 id="dialog-title">Capture a moment</h2>
     <label>Date <input name="date" type="date" required></label>
@@ -68,6 +68,8 @@
 <script src="js/modules/dlgedit.js"></script>
 <script src="js/modules/iostats.js"></script>
 <script src="js/modules/effects.js"></script>
+<script src="js/modules/apibridge.js"></script>
 <script src="js/app.js"></script>
 </body>
+<div id="a11y-status" class="visually-hidden" aria-live="polite"></div>
 </html>

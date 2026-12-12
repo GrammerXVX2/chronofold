@@ -228,6 +228,7 @@
       chip.type = "button";
       chip.setAttribute("data-tag", tag);
       chip.className = has(keep, tag) ? "tag-chip active" : "tag-chip";
+      chip.setAttribute("aria-pressed", has(keep, tag) ? "true" : "false");
       chip.textContent = tag;
       row.appendChild(chip);
     }
@@ -271,7 +272,8 @@
         if (!chip) {
           return;
         }
-        toggleClassName(chip, "active");
+        var active = toggleClassName(chip, "active");
+        chip.setAttribute("aria-pressed", active ? "true" : "false");
         applyFilters(ctx);
       });
     }
