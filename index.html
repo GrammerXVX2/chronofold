@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chronofold — your life, folded into a stream</title>
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+
+<header class="hero">
+  <h1 class="hero-title">Chrono<span class="accent">fold</span></h1>
+  <p class="hero-sub">Your life, folded into a stream of moments.</p>
+  <div class="hero-actions">
+    <button id="btn-add-event" class="btn btn-primary" type="button">+ Capture a moment</button>
+    <button id="btn-export" class="btn" type="button">Export JSON</button>
+    <button id="btn-import" class="btn" type="button">Import JSON</button>
+    <input id="import-file" type="file" accept="application/json" hidden>
+  </div>
+</header>
+
+<section class="filters" id="filters" aria-label="Timeline filters">
+  <input id="search" class="search" type="search" placeholder="Search moments…">
+  <div class="tag-row" id="tag-row"></div>
+</section>
+
+<main class="timeline-wrap">
+  <div class="spine" aria-hidden="true"></div>
+  <ol class="timeline" id="timeline"></ol>
+  <div class="empty" id="empty-state" hidden>
+    <div class="empty-glyph">✦</div>
+    <p>The fold is empty. Capture your first moment.</p>
+  </div>
+</main>
+
+<dialog id="event-dialog" class="dialog">
+  <form id="event-form" method="dialog">
+    <h2 id="dialog-title">Capture a moment</h2>
+    <label>Date <input name="date" type="date" required></label>
+    <label>Title <input name="title" type="text" required maxlength="120" placeholder="A short name for the moment"></label>
+    <label>Story <textarea name="text" rows="3" maxlength="1000" placeholder="What happened?"></textarea></label>
+    <label>Mood
+      <select name="mood">
+        <option value="milestone">✦ Milestone</option>
+        <option value="joy">✧ Joy</option>
+        <option value="idea">◈ Idea</option>
+        <option value="loss">◌ Loss</option>
+        <option value="note">· Note</option>
+      </select>
+    </label>
+    <label>Tags <input name="tags" type="text" placeholder="comma, separated, tags"></label>
+    <div class="dialog-actions">
+      <button type="button" class="btn" id="btn-cancel">Cancel</button>
+      <button type="submit" class="btn btn-primary" id="btn-save">Save moment</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="footer">
+  <span>Chronofold · moments stay in your browser (localStorage)</span>
+  <span class="footer-stats" id="footer-stats"></span>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/modules/render.js"></script>
+<script src="js/modules/filters.js"></script>
+<script src="js/modules/dlgedit.js"></script>
+<script src="js/modules/iostats.js"></script>
+<script src="js/modules/effects.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
